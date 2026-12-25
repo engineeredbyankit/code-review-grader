@@ -1,0 +1,28 @@
+{
+  "spec_version": "1.0",
+  "change_id": "C01",
+  "repo": "example/shop",
+  "base_commit": "1111111111111111111111111111111111111111",
+  "head_commit": "2222222222222222222222222222222222222222",
+  "issues": [
+    {
+      "id": "C01-1",
+      "problem": "TAX_RATE is typed as 0.02, which is 2%. The tax is 20%, so it should be 0.20.",
+      "result": "A 100 euro order gets 2 euros of tax instead of 20.",
+      "places": [
+        {"file": "shop/tax.py", "version": "after", "start_line": 12, "end_line": 12, "name": "TAX_RATE"},
+        {"file": "shop/tax.py", "version": "after", "start_line": 20, "end_line": 21, "name": "add_tax"}
+      ],
+      "counts": [
+        "The rate should be 0.20, not 0.02",
+        "Orders get ten times too little tax"
+      ],
+      "does_not_count": [
+        "TAX_RATE should come from a settings file",
+        "add_tax should round to two decimals"
+      ],
+      "severity": "high",
+      "notes": "Made-up example."
+    }
+  ]
+}

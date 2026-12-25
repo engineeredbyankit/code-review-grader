@@ -1,0 +1,14 @@
+{
+  "spec_version": "1.0",
+  "change_id": "C01",
+  "reviewer": "R1",
+  "run": 2,
+  "finished": true,
+  "comments": [
+    {
+      "id": "c1", "kind": "line", "file": "shop/tax.py",
+      "version": "after", "start_line": 20, "end_line": 20,
+      "text": "Please check this calculation again."
+    }
+  ]
+}

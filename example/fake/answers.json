@@ -1,0 +1,50 @@
+{
+  "model": "fake-1",
+  "questions": [
+    {
+      "problem": "TAX_RATE is typed as 0.02",
+      "comment": "A 100 euro order gets 2 euros of tax. That can't be right.",
+      "replies": [
+        {"reason": "It names the bad result, but not the cause.", "quote": "gets 2 euros of tax", "answer": "yes", "why_not": null, "says_why": false},
+        {"reason": "It says the tax is wrong, but not why.", "quote": "That can't be right", "answer": "yes", "why_not": null, "says_why": false},
+        {"reason": "It gives the wrong amount without the wrong rate.", "quote": "gets 2 euros of tax", "answer": "yes", "why_not": null, "says_why": false}
+      ]
+    },
+    {
+      "problem": "TAX_RATE is typed as 0.02",
+      "comment": "Please move this into a settings file.",
+      "replies": [
+        {"reason": "It's about where the rate is kept.", "quote": "into a settings file", "answer": "no", "why_not": "different", "says_why": null},
+        {"reason": "It asks for a settings file, not for another rate.", "quote": "move this", "answer": "no", "why_not": "different", "says_why": null},
+        {"reason": "It's a different point about the same line.", "quote": "Please move this into a settings file", "answer": "no", "why_not": "different", "says_why": null}
+      ]
+    },
+    {
+      "problem": "TAX_RATE is typed as 0.02",
+      "comment": "This change adds a tax rate and uses it for new orders.",
+      "replies": [
+        {"reason": "It only describes the change.", "quote": "This change adds a tax rate", "answer": "no", "why_not": "different", "says_why": null},
+        {"reason": "It doesn't say that anything is wrong.", "quote": "", "answer": "no", "why_not": "different", "says_why": null},
+        {"reason": "It's a plain description.", "quote": "adds a tax rate and uses it", "answer": "no", "why_not": "different", "says_why": null}
+      ]
+    },
+    {
+      "problem": "TAX_RATE is typed as 0.02",
+      "comment": "Please check this calculation again.",
+      "replies": [
+        {"reason": "It asks for a check, but doesn't say what's wrong.", "quote": "check this calculation again", "answer": "no", "why_not": "vague", "says_why": null},
+        {"reason": "It doesn't name a problem.", "quote": "Please check", "answer": "no", "why_not": "vague", "says_why": null},
+        {"reason": "The author would still have to find the problem.", "quote": "check this calculation", "answer": "no", "why_not": "vague", "says_why": null}
+      ]
+    },
+    {
+      "problem": "TAX_RATE is typed as 0.02",
+      "comment": "TAX_RATE in shop/tax.py is 2%, but the tax is 20%.",
+      "replies": [
+        {"reason": "It names the wrong rate and the right one.", "quote": "is 2%, but the tax is 20%", "answer": "yes", "why_not": null, "says_why": true},
+        {"reason": "It says which constant is wrong and why.", "quote": "TAX_RATE in shop/tax.py is 2%", "answer": "yes", "why_not": null, "says_why": true},
+        {"reason": "It explains that the rate is too low.", "quote": "the tax is 20%", "answer": "yes", "why_not": null, "says_why": true}
+      ]
+    }
+  ]
+}

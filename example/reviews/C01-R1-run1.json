@@ -1,0 +1,24 @@
+{
+  "spec_version": "1.0",
+  "change_id": "C01",
+  "reviewer": "R1",
+  "run": 1,
+  "finished": true,
+  "comments": [
+    {
+      "id": "c1", "kind": "line", "file": "shop/tax.py",
+      "version": "after", "start_line": 20, "end_line": 20,
+      "text": "A 100 euro order gets 2 euros of tax. That can't be right."
+    },
+    {
+      "id": "c2", "kind": "line", "file": "shop/tax.py",
+      "version": "after", "start_line": 12, "end_line": 12,
+      "text": "Please move this into a settings file."
+    },
+    {
+      "id": "c3", "kind": "general", "file": null,
+      "version": null, "start_line": null, "end_line": null,
+      "text": "This change adds a tax rate and uses it for new orders."
+    }
+  ]
+}

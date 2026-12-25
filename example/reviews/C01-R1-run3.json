@@ -1,0 +1,14 @@
+{
+  "spec_version": "1.0",
+  "change_id": "C01",
+  "reviewer": "R1",
+  "run": 3,
+  "finished": true,
+  "comments": [
+    {
+      "id": "c1", "kind": "general", "file": null,
+      "version": null, "start_line": null, "end_line": null,
+      "text": "TAX_RATE in shop/tax.py is 2%, but the tax is 20%."
+    }
+  ]
+}

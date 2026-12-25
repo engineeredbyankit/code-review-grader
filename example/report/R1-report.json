@@ -1,0 +1,152 @@
+{
+  "reviewer": "R1",
+  "status": "final",
+  "judge": {
+    "model": "fake-1",
+    "settings": {},
+    "instructions_version": 1,
+    "instructions_fingerprint": "b724cbdd974406abbf2ee20c7c9887cca23f7fbf863c2d21c78659bd6042523e"
+  },
+  "claude_versions": [],
+  "answers": {
+    "judge": 5,
+    "person": 0,
+    "open": 0
+  },
+  "judge_check": {
+    "labelled_answers": 0,
+    "matches": 0,
+    "labelled_results": 0,
+    "needed": 30,
+    "caught": 0,
+    "close_or_missed": 0,
+    "needed_of_each": 10,
+    "for_this_reviewer": 0,
+    "enough": false
+  },
+  "score": {
+    "issues": 1,
+    "caught": 1,
+    "not_caught": 0,
+    "open": 0,
+    "range": [
+      0.21,
+      1.0
+    ]
+  },
+  "severity": {
+    "high": {
+      "issues": 1,
+      "caught": 1,
+      "not_caught": 0,
+      "open": 0
+    },
+    "medium": {
+      "issues": 0,
+      "caught": 0,
+      "not_caught": 0,
+      "open": 0
+    },
+    "low": {
+      "issues": 0,
+      "caught": 0,
+      "not_caught": 0,
+      "open": 0
+    }
+  },
+  "issues": [
+    {
+      "id": "C01-1",
+      "severity": "high",
+      "problem": "TAX_RATE is typed as 0.02, which is 2%. The tax is 20%, so it should be 0.20.",
+      "result": "A 100 euro order gets 2 euros of tax instead of 20.",
+      "overall": {
+        "result": "caught",
+        "caught": 2,
+        "runs": 3
+      },
+      "by_run": {
+        "1": {
+          "result": "caught",
+          "notes": [
+            "didn't say why"
+          ],
+          "verdicts": {
+            "c1": "yes",
+            "c2": "no",
+            "c3": "no"
+          }
+        },
+        "2": {
+          "result": "close",
+          "notes": [],
+          "verdicts": {
+            "c1": "vague"
+          }
+        },
+        "3": {
+          "result": "caught",
+          "notes": [
+            "not on the listed lines"
+          ],
+          "verdicts": {
+            "c1": "yes"
+          }
+        }
+      },
+      "close_comments": [
+        {
+          "run": "C01-R1-run2",
+          "reason": "vague",
+          "comment": {
+            "id": "c1",
+            "kind": "line",
+            "file": "shop/tax.py",
+            "version": "after",
+            "start_line": 20,
+            "end_line": 20,
+            "text": "Please check this calculation again."
+          }
+        }
+      ]
+    }
+  ],
+  "finished_runs": 3,
+  "unlisted": {
+    "all": 2,
+    "real": 0,
+    "false": 0,
+    "other": 0,
+    "not_sorted": 2
+  },
+  "unlisted_per_run": 0.7,
+  "unlisted_by_run": {
+    "C01-R1-run1": {
+      "all": 2,
+      "real": 0,
+      "false": 0,
+      "other": 0,
+      "not_sorted": 2
+    },
+    "C01-R1-run2": {
+      "all": 0,
+      "real": 0,
+      "false": 0,
+      "other": 0,
+      "not_sorted": 0
+    },
+    "C01-R1-run3": {
+      "all": 0,
+      "real": 0,
+      "false": 0,
+      "other": 0,
+      "not_sorted": 0
+    }
+  },
+  "sorted_comments": {
+    "real": [],
+    "false": []
+  },
+  "not_finished": [],
+  "no_review": []
+}
